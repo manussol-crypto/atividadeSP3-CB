@@ -1,0 +1,36 @@
+html {
+    position: relative;
+    min-height: 100%;
+}
+
+body {
+    margin-bottom: 60px;
+}
+
+a.navbar-brand {
+    white-space: normal;
+    text-align: center;
+    word-break: break-all;
+    font-weight: bold;
+}
+
+a {
+    color: #0077cc;
+}
+
+.border-top {
+    border-top: 1px solid #0e0e0e !important;
+}
+
+.border-bottom {
+    border-bottom: 1px solid #131212 !important;
+}
+
+.footer {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    white-space: nowrap;
+    line-height: 60px;
+}
+
